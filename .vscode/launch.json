@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "MetroGraph Madrid",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}\\metro_madrid\\main.py",
+            "console": "integratedTerminal",
+            "python": "c:\\Users\\Sara\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        }
+    ]
+}
